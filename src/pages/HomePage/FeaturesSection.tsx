@@ -1,5 +1,6 @@
 import React from "react";
-import { buildAbsoluteUrl, type Feature } from "../../services/api";
+import { type Feature } from "../../services/types";
+import { buildStrapiUrl } from "../../services/utils";
 
 type Props = { features: Feature[]; title: string; subtitle: string; text?: string };
 
@@ -18,8 +19,10 @@ const FeaturesSection: React.FC<Props> = ({ features, title, subtitle, text }) =
                   <div className="features__items-block-ad">
                     <img
                       className="features__items-img"
-                      src={f.image ? buildAbsoluteUrl(f.image) : "images/feature-1.webp"}
+                      src={f.image ? buildStrapiUrl(f.image.url) : "images/feature-1.webp"}
                       alt={f.title}
+                      width={45}
+                      height={45}
                     />
                   </div>
                   <h2 className="features__items-title">{f.title}</h2>

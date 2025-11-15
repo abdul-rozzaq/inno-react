@@ -1,5 +1,6 @@
 import React from "react";
-import { buildAbsoluteUrl, type Service } from "../../services/api";
+import { type Service } from "../../services/types";
+import { buildStrapiUrl } from "../../services/utils";
 
 type Props = { services: Service[]; title: string; text?: string };
 
@@ -21,7 +22,7 @@ const ServicesSection: React.FC<Props> = ({ services, title, text }) => {
                   </div>
                   <img
                     className="service__item-box-img"
-                    src={s.image ? buildAbsoluteUrl(s.image) : "images/services-1.webp"}
+                    src={s.image ? buildStrapiUrl(s.image.url) : "images/services-1.webp"}
                     alt={s.title}
                     height={360}
                   />

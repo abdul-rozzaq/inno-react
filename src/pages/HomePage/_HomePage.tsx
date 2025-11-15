@@ -1,69 +1,61 @@
-import React, { useEffect, useState } from "react";
-
 import AboutSection from "./AboutSection";
 import FeaturesSection from "./FeaturesSection";
 import ServicesSection from "./ServicesSection";
 import OffersSection from "./OffersSection";
 import CommentsSection from "./CommentsSection";
-import type { HomePageData } from "../../services/api";
-import { fetchHomePage } from "../../services/api";
+import { useHomePage } from "../../services/hooks";
 import HeroSection from "./HeroSection";
 
 const HomePage = () => {
-  const [data, setData] = useState<HomePageData | null>(null);
-  const [error, setError] = useState<string | null>(null);
-
-  useEffect(() => {
-    fetchHomePage()
-      .then(setData)
-      .catch((e) => setError(e.message));
-  }, []);
+  const { loading, error, data } = useHomePage();
 
   if (error) {
     return <div style={{ color: "red" }}>Failed to load: {error}</div>;
   }
 
-  if (!data) {
+  if (loading || !data) {
     return <div>Loading...</div>;
   }
+
+  const homePage = data.homePage;
 
   return (
     <>
       <HeroSection
-        title={data.header_title}
-        subtitle={data.header_subtitle}
-        videoLink={data.header_video_link}
-        image={data.header_image || undefined}
+        title={homePage.HeroSection.Header.title}
+        subtitle={homePage.HeroSection.Header.subtitle}
+        videoLink={homePage.HeroSection.video_link}
+        image={homePage.HeroSection.image}
       />
       <AboutSection
-        title={data.about_title}
-        subtitle={data.about_subtitle}
-        text={data.about_text}
-        image={data.about_image || "/images/about.webp"}
-        skills={data.skills}
+        title={homePage.AboutSection.Header.title}
+        subtitle={homePage.AboutSection.Header.subtitle}
+        text={homePage.AboutSection.text}
+        image={homePage.AboutSection.image}
+        skills={homePage.AboutSection.Skills}
       />
       <FeaturesSection
-        features={data.features}
-        title={data.features_title}
-        subtitle={data.features_subtitle}
-        text={data.features_text}
+        features={homePage.FeaturesSection.Features}
+        title={homePage.FeaturesSection.Header.title}
+        subtitle={homePage.FeaturesSection.Header.subtitle}
+        text={homePage.FeaturesSection.text}
       />
       <ServicesSection
-        services={data.services}
-        title={data.services_title}
-        text={data.services_text}
+        services={homePage.ServicesSection.Items}
+        title={homePage.ServicesSection.Header.title}
+        text={homePage.ServicesSection.Header.subtitle}
       />
       <OffersSection
-        pricing={data.pricing}
-        badge={data.offers_badge}
-        title={data.offers_title}
-        toggleLeft={data.offers_toggle_left}
-        toggleRight={data.offers_toggle_right}
+        pricing={homePage.OffersSection.Items}
+        badge="PRICING"
+        title={homePage.OffersSection.Header.title}
+        toggleLeft={homePage.OffersSection.toggle_left}
+        toggleRight={homePage.OffersSection.toggle_right}
       />
       <CommentsSection
-        testimonials={data.testimonials}
-        title={data.testimonials_title}
-        text={data.testimonials_text}
+        testimonials={homePage.TestimonialsSection.Items}
+        title={homePage.TestimonialsSection.Header.title}
+        text={homePage.TestimonialsSection.Header.subtitle}
       />
     </>
   );

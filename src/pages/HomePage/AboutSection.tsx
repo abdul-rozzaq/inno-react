@@ -1,12 +1,13 @@
 import React from "react";
-import { buildAbsoluteUrl, type Skill } from "../../services/api";
+import { buildStrapiUrl } from "../../services/utils";
+import type { StrapiImage, Skill } from "../../services/types";
 
 type Props = {
   title: string;
   subtitle: string;
   text: string;
-  image?: string | null;
-  skills: Skill[];
+  image?: StrapiImage | null;
+  skills?: Skill[];
 };
 
 const AboutSection: React.FC<Props> = ({ title, subtitle, text, image, skills }) => {
@@ -21,20 +22,20 @@ const AboutSection: React.FC<Props> = ({ title, subtitle, text, image, skills })
             <div className="about__start-statistic">
               <img
                 className="about__start-statistic-img"
-                src={image ? buildAbsoluteUrl(image) : "./images/about.webp"}
+                src={image ? buildStrapiUrl(image.url) : "./images/about.webp"}
                 alt="about"
               />
               <div className="about__start-items">
-                {skills?.map((s) => (
-                  <div className="about__start-values" key={`${s.id ?? s.title}`}>
+                {skills?.map((skill) => (
+                  <div className="about__start-values" key={skill.id}>
                     <div className="about__start-values-item">
-                      <h3 className="about__start-values-title">{s.title}</h3>
-                      <p className="about__start-values-percent">{s.percent}%</p>
+                      <h3 className="about__start-values-title">{skill.title}</h3>
+                      <p className="about__start-values-percent">{skill.percent}%</p>
                     </div>
                     <div className="about__start-values-show">
                       <div
                         className="about__start-values-show-in"
-                        style={{ width: `${s.percent}%` }}
+                        style={{ width: `${skill.percent}%` }}
                       />
                     </div>
                   </div>

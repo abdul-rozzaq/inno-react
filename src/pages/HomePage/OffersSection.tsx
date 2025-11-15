@@ -1,5 +1,5 @@
 import React from "react";
-import type { Pricing } from "../../services/api";
+import type { Pricing } from "../../services/types";
 
 type Props = {
   pricing: Pricing[];

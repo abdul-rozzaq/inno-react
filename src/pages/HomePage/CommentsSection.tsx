@@ -1,8 +1,9 @@
-import React, { useEffect } from "react";
-import { buildAbsoluteUrl, type Testimonial } from "../../services/api";
+import React from "react";
+import { type Testimonial } from "../../services/types";
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination } from "swiper/modules";
+import { buildStrapiUrl } from "../../services/utils";
 
 type Props = { testimonials: Testimonial[]; title: string; text?: string };
 
@@ -33,7 +34,7 @@ const CommentsSection: React.FC<Props> = ({ testimonials, title, text }) => {
                 </div>
                 <div className="slide-acc">
                   <img
-                    src={t.avatar ? buildAbsoluteUrl(t.avatar) : "./images/profile.webp"}
+                    src={t.avatar ? buildStrapiUrl(t.avatar.url) : "./images/profile.webp"}
                     alt={t.name}
                     width={90}
                     height={90}

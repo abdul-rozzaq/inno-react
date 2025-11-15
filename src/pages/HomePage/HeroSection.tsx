@@ -1,11 +1,12 @@
 import React from "react";
-import { buildAbsoluteUrl } from "../../services/api";
+import { buildStrapiUrl } from "../../services/utils";
+import type { StrapiImage } from "../../services/types";
 
 type Props = {
   title: string;
   subtitle: string;
   videoLink?: string | null;
-  image?: string | null;
+  image?: StrapiImage | null;
 };
 
 const HeroSection: React.FC<Props> = ({ title, subtitle, videoLink, image }) => {
@@ -34,7 +35,7 @@ const HeroSection: React.FC<Props> = ({ title, subtitle, videoLink, image }) => 
           <div className="header__content-right">
             <img
               className="header__content-right-img"
-              src={image ? buildAbsoluteUrl(image) : "./images/header__img.webp"}
+              src={image ? buildStrapiUrl(image.url) : "./images/header__img.webp"}
               alt="headerBg"
             />
           </div>
