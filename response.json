@@ -1,0 +1,186 @@
+{
+    "header_title": "We target the audience with our ideas.",
+    "header_subtitle": "Advertising is relied upon to impact the states of mind, expectations and conduct of the customer’s clients and in this way increment.",
+    "header_video_link": "#!",
+    "header_image": "/home/header/header__img.webp",
+    
+    "about_title": "ABOUT US",
+    "about_subtitle": "Transforming brands with creativity",
+    "about_text": "As a rule the organization settles on the inventive and media choices. Regularly it supplies supporting statistical surveying too, and may even be associated.",
+    "about_image": "/home/about/about.webp",
+    
+    "footer_title": "INNOVATED",
+    "footer_text": "Advertising office is a business that helps promoters in all phases of the advertising procedure – from record administration.",
+    "skills": [
+        {
+            "id": 1,
+            "title": "Web Design",
+            "percent": 80,
+            "order": 1,
+            "homepage": 1
+        },
+        {
+            "id": 2,
+            "title": "UI & UX Design",
+            "percent": 90,
+            "order": 2,
+            "homepage": 1
+        },
+        {
+            "id": 3,
+            "title": "Graphic Design",
+            "percent": 75,
+            "order": 3,
+            "homepage": 1
+        },
+        {
+            "id": 4,
+            "title": "Photo Retouching",
+            "percent": 80,
+            "order": 4,
+            "homepage": 1
+        }
+    ],
+    "features": [
+        {
+            "id": 1,
+            "title": "High Quality",
+            "description": "An agency philosophy is distinctive features.",
+            "image": "/home/features/feature-1.webp",
+            "order": 1,
+            "homepage": 1
+        },
+        {
+            "id": 2,
+            "title": "User Friendly",
+            "description": "An agency philosophy is distinctive features.",
+            "image": "/home/features/feature-2.webp",
+            "order": 2,
+            "homepage": 1
+        },
+        {
+            "id": 3,
+            "title": "Notifications",
+            "description": "An agency philosophy is distinctive features.",
+            "image": "/home/features/feature-3.webp",
+            "order": 3,
+            "homepage": 1
+        },
+        {
+            "id": 4,
+            "title": "24/7 Support",
+            "description": "An agency philosophy is distinctive features.",
+            "image": "/home/features/feature-4.webp",
+            "order": 4,
+            "homepage": 1
+        }
+    ],
+    "services": [
+        {
+            "id": 1,
+            "title": "Web Development",
+            "description": "Lorem ipsum dolor sit ame consectetur elit.",
+            "image": "/home/services/services-1.webp",
+            "order": 1,
+            "homepage": 1
+        },
+        {
+            "id": 2,
+            "title": "Product Branding",
+            "description": "Lorem ipsum dolor sit ame consectetur elit.",
+            "image": "/home/services/services-2.webp",
+            "order": 2,
+            "homepage": 1
+        },
+        {
+            "id": 3,
+            "title": "Website Solution",
+            "description": "Lorem ipsum dolor sit ame consectetur elit.",
+            "image": "/home/services/services-3.webp",
+            "order": 3,
+            "homepage": 1
+        },
+        {
+            "id": 4,
+            "title": "Clean Code",
+            "description": "Lorem ipsum dolor sit ame consectetur elit.",
+            "image": "/home/services/services-4.webp",
+            "order": 4,
+            "homepage": 1
+        },
+        {
+            "id": 5,
+            "title": "Digital Marketing",
+            "description": "Lorem ipsum dolor sit ame consectetur elit.",
+            "image": "/home/services/services-5.webp",
+            "order": 5,
+            "homepage": 1
+        },
+        {
+            "id": 6,
+            "title": "Custom Support",
+            "description": "Lorem ipsum dolor sit ame consectetur elit.",
+            "image": "/home/services/services-6.webp",
+            "order": 6,
+            "homepage": 1
+        }
+    ],
+    "pricing": [
+        {
+            "id": 1,
+            "title": "BASIC",
+            "price": "$20",
+            "period": "Per month",
+            "disk_space": "25 GB Disk Space",
+            "support": "Mail Support",
+            "domains": "15 Domains",
+            "license": "No License",
+            "order": 1,
+            "homepage": 1
+        },
+        {
+            "id": 2,
+            "title": "Business",
+            "price": "$30",
+            "period": "Per month",
+            "disk_space": "30 GB Disk Space",
+            "support": "Mail Support",
+            "domains": "25 Domains",
+            "license": "No License",
+            "order": 2,
+            "homepage": 1
+        },
+        {
+            "id": 3,
+            "title": "Premium",
+            "price": "$50",
+            "period": "Per month",
+            "disk_space": "50 GB Disk Space",
+            "support": "Mail Support",
+            "domains": "40 Domains",
+            "license": "No License",
+            "order": 3,
+            "homepage": 1
+        }
+    ],
+    "testimonials": [
+        {
+            "id": 1,
+            "name": "Corey Herwitz",
+            "position": "Marketing Officer",
+            "comment": "Over the years, The Agency Creative have worked with us on everything from brand design, video, photography.",
+            "avatar": "/home/testimonials/profile.webp",
+            "order": 1,
+            "homepage": 1
+        },
+        {
+            "id": 2,
+            "name": "Jakob Calzoni",
+            "position": "Marketing Officer",
+            "comment": "Always a pleasure to work with The Agency Creative. Such professional and happy people and you know.",
+            "avatar": "/home/testimonials/acc.webp",
+            "order": 2,
+            "homepage": 1
+        }
+    ]
+}
